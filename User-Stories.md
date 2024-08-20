@@ -31,3 +31,26 @@
      * I will be able to login from the homepage
 # Demo User
 ### **As a first-time user who just wants to try out Aunt-Angies-Cookies, I want to be able to login as a demo user with a single button click on the login and signup form, so that I can explore the site features without having to signup.**
+
+#Cookie page
+###As the owner of the site, I will be able to post cookies by using an 'Add New Cookie' button with a price and description for users to view.
+###As the owner of the cookie page, I will be able to edit and delete previously posted cookies.
+###As a user, I will be able to view and add a cookie to my shopping cart.
+##The shopping cart will be fully functioning with the ability to purchase items in the cart by using a credit card as payment(future feature).
+
+#Reviews
+###As the owner of the cookie page, i will not be able to post a review.
+###As a user who does not own the cookie page, I will be able to add a review for a cookie and view other users reviews.
+###As a user, I will be able to edit and delete a previous review.
+
+#Cookie Images
+###As the owner of a cookie page, I will be able to view all images associated with a cookie page.
+###As the owner of a cookie page, I will be able to add images to a cookie page.
+###As the owner of a cookie page, I will be able to edit/delete images to a cookie page.
+###As a user, I will only be able to view the images added to a cookie page.
+
+#Review Images
+###As the owner of a review, I will be able to view all images associated with a review.
+###As the owner of a review, I will be able to add images to a review.
+###As the owner of a review, I will be able to edit/delete images to a review.
+###As a user who doesn't own a review, I will only be able to view the images added to a review.
