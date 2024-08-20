@@ -15,7 +15,4 @@
 # [[Frontend Routes]]
 
 
-# [[Wireframe]]
-
-
 # [[Redux Store]]
