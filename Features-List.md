@@ -1,6 +1,6 @@
 ## Feature List:
 
-##Minimum required
+### Minimum required
 
 ### Cookies
 * User should be able to view their created cookie page.
@@ -14,7 +14,7 @@
 * Users should be able to update the review on an associated cookie page.
 * Users should be able to delete a review on an associated cookie page.
 
-#2 bonus features 
+### 2 bonus features 
 
 ### Cookie Images
 * Users should be able to view all images on a cookie page.
