@@ -7,6 +7,8 @@
 
 # [[Database Schema]]
 
+# [[Wireframe]]
+
 # [[API Backend Routes]]
 
 
