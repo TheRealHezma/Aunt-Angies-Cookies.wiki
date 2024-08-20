@@ -1,8 +1,6 @@
 #Welcome to the Aunt-Angies-Cookies!
 
 
-# [[Task List]]
-
 # [[Features List]]
 
 # [[User Stories]]
